@@ -6,7 +6,7 @@
 # 🚀 About Me
 I'm an **Informatics Engineering** student at **Universitas Maritim Raja Ali Haji (UMRAH)**, driven by a passion for crafting seamless digital experiences. The dynamic nature of the web pushes me to keep translating complex logic into intuitive, pixel-perfect interfaces
 
-My main focus is **Front-End Development** crafting clean, functional, and memorable digital experiences. Alongside expanding into **UI/UX Design** to build more user-centric interfaces, I have a strong and growing interest in **Data Science** and **Machine Learning**. I believe the most impactful products are not only intuitive to use but also powered by smart, data-driven insights.
+My main focus is **Front-End Development** crafting clean, functional, and memorable digital experiences. Alongside expanding into **UI/UX Design** to build more user-centric interfaces, I have a strong and growing interest in **Data Science**. I believe the most impactful products are not only intuitive to use but also powered by smart, data-driven insights.
 
 
 ## 🌐 Socials:
